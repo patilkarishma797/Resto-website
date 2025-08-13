@@ -1,21 +1,21 @@
 <template>
-  <div class="d-flex justify-center">
-    <div class="signUp-container w-50">
-      <img class="resto-logo" src="../../src/assets/resto-logo.png" alt="">
-      <h1>Sign Up</h1>
-      <div class="main">
-        <div class="fields w-50">
-          <input type="text" v-model="name" placeholder="Enter Name" class="inputs">
-          <input type="text" v-model="email" placeholder="Enter Email" class="inputs">
-          <input type="password" v-model="password" placeholder="Enter Password" class="inputs">
+  <div class="login-page">
+    <div class="login-card">
+      <!-- <img class="resto-logo" src="../../src/assets/resto-logo.png" alt=""> -->
+      <h1 class="login-title">Sign Up</h1>
+     
+        <div class="">
+          <input type="text" v-model="name" placeholder="Enter Name" class="login-input">
+          <input type="text" v-model="email" placeholder="Enter Email" class="login-input">
+          <input type="password" v-model="password" placeholder="Enter Password" class="login-input">
         </div>
         <div class="w-50">
-          <button v-on:click="signUp" class="btn-save">Save</button>
+          <button v-on:click="signUp" class="login-btn">Save</button>
           <p>
             <router-link to="/login"> Login </router-link>
           </p>
         </div>
-      </div>
+     
     </div>
   </div>
 </template>
@@ -89,72 +89,4 @@ export default {
 }
 </script>
 
-<style scoped>
-body {
-  margin: 0;
-  padding: 0;
-}
 
-/* Orange to light yellow background */
-.d-flex {
-  height: 100vh;
-  background: linear-gradient(135deg, #ff7e00, #fff1b8);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-/* Glassmorphism effect */
-.signUp-container {
-  background: rgba(255, 255, 255, 0.15);
-  border-radius: 16px;
-  padding: 40px 30px;
-  width: 380px;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
-  text-align: center;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-/* Logo styling (optional) */
-.resto-logo {
-  width: 80px;
-  margin-bottom: 10px;
-}
-
-/* Input fields */
-.inputs {
-  width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  border-radius: 8px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-/* Save button */
-.btn-save {
-  background-color: #ff6b00;
-  color: white;
-  border: none;
-  padding: 12px 20px;
-  width: 100%;
-  font-weight: bold;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-  transition: background 0.3s ease;
-}
-
-.btn-save:hover {
-  background-color: #e65c00;
-}
-
-/* Link */
-a {
-  color: white;
-  text-decoration: underline;
-  font-weight: 500;
-}
-</style>

@@ -122,7 +122,7 @@ display: flex;
 .remember-me {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content:center;
   color: white;
   font-size: 14px;
   margin: 10px 0 20px;
@@ -133,7 +133,7 @@ display: flex;
   color: white;
   border: none;
   padding: 12px 20px;
-  width: 100%;
+  width: 50%;
   font-weight: bold;
   border-radius: 8px;
   cursor: pointer;
